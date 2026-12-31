@@ -194,10 +194,10 @@ Widget buildSearchItem(context, model) {
                     width: 4,
                   ),
                   Text('${model.startTime}',
-                      style: Theme.of(context).textTheme.subtitle2),
+                      style: Theme.of(context).textTheme.titleSmall),
                   Text(' - '),
                   Text('${model.endTime}',
-                      style: Theme.of(context).textTheme.subtitle2),
+                      style: Theme.of(context).textTheme.titleSmall),
                 ],
               ),
               SizedBox(
@@ -205,7 +205,7 @@ Widget buildSearchItem(context, model) {
               ),
               Text(
                 '${model.note}',
-                style: Theme.of(context).textTheme.subtitle2,
+                style: Theme.of(context).textTheme.titleSmall,
               ),
             ],
           ),
@@ -220,7 +220,7 @@ Widget buildSearchItem(context, model) {
           quarterTurns: 3,
           child: Text(
             'new',
-            style: Theme.of(context).textTheme.subtitle2,
+            style: Theme.of(context).textTheme.titleSmall,
           ),
         ),
       ],

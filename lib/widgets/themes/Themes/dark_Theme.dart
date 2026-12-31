@@ -9,27 +9,27 @@ ThemeData darkTheme =ThemeData(
     color:darkHeaderClr,
   ),
   textTheme: TextTheme(
-    caption: TextStyle(
+    bodySmall: TextStyle(
       fontFamily: 'lightFont',
       fontSize: 20,
     ),
-    subtitle1: TextStyle(
+    titleMedium: TextStyle(
       fontSize: 20,
       fontFamily: 'lightFont',
 
     ),
-    bodyText1: TextStyle(
+    bodyLarge: TextStyle(
       fontSize: 40,
       fontFamily: 'lightFont',
       fontWeight: FontWeight.bold,
       color: Colors.white
     ),
-    bodyText2: TextStyle(
+    bodyMedium: TextStyle(
         fontSize: 30,
         fontWeight: FontWeight.bold,
         color: Colors.white
     ),
-    subtitle2: TextStyle(
+    titleSmall: TextStyle(
         fontSize: 20,
         fontFamily: 'lightFont',
         fontWeight: FontWeight.bold,

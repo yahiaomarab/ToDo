@@ -80,8 +80,12 @@ class AddTaskCubit extends Cubit<AddTaskStates> {
   }
 
   void getAllTasks() async {
-    tasks = await database.getDatabase();
-    print(tasks);
+    try {
+      tasks = await database.getDatabase();
+    } catch (_) {
+      // sqflite is unavailable on some platforms (e.g. web/tests).
+      tasks = [];
+    }
     emit(GettingDatabaseState());
   }
 

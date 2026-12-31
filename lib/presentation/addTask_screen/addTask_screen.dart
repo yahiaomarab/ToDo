@@ -42,7 +42,7 @@ class AddTaskScreen extends StatelessWidget {
                       children: [
                         Text(
                           'Add Task',
-                          style: Theme.of(context).textTheme.bodyText2,
+                          style: Theme.of(context).textTheme.bodyMedium,
                         ),
                         SizedBox(
                           height: 15,
@@ -239,7 +239,7 @@ class AddTaskScreen extends StatelessWidget {
                               children: [
                                 Text(
                                   'Color',
-                                  style: Theme.of(context).textTheme.subtitle2,
+                                  style: Theme.of(context).textTheme.titleSmall,
                                 ),
                                 SizedBox(
                                   height: 5,

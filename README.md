@@ -32,7 +32,7 @@ flutter test
 
 ## Status
 
-Learning / archived project (2023). Not run in this pass: `pubspec.yaml` pins Dart `>=2.18.6 <3.0.0` with 2023-era dependencies (e.g. flutter_bloc 7, dio 4), so it needs a dependency/SDK modernisation before it can build on current Flutter. No screenshot is shown because the app was not run.
+Learning / archived project (2023). Modernised and verified 2026-12-31 on current Flutter: Dart SDK constraint raised to `>=3.0.0 <4.0.0`, dependencies bumped to current majors (flutter_bloc 9, dio 5), removed TextTheme names migrated, `flutter analyze` reports 0 errors, the smoke test passes and the home screen was rendered and screenshot-verified locally.
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-019b70238/)

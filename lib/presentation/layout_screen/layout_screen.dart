@@ -110,9 +110,9 @@ class LayoutScreen extends StatelessWidget {
                   padding:
                       const EdgeInsets.symmetric(horizontal: 30, vertical: 10),
                   child: Text(
-                    'No tasks created yet ! \n  create your own taskes from click addtask button',
+                    'No tasks created yet!\nCreate your own tasks by tapping the Add Task button.',
                     textAlign: TextAlign.center,
-                    style: Theme.of(context).textTheme.caption,
+                    style: Theme.of(context).textTheme.bodySmall,
                   ),
                 ),
               ],
@@ -267,10 +267,10 @@ class LayoutScreen extends StatelessWidget {
                         width: 4,
                       ),
                       Text('${model.startTime}',
-                          style: Theme.of(context).textTheme.subtitle2),
+                          style: Theme.of(context).textTheme.titleSmall),
                       Text(' - '),
                       Text('${model.endTime}',
-                          style: Theme.of(context).textTheme.subtitle2),
+                          style: Theme.of(context).textTheme.titleSmall),
                     ],
                   ),
                   SizedBox(
@@ -278,7 +278,7 @@ class LayoutScreen extends StatelessWidget {
                   ),
                   Text(
                     '${model.note}',
-                    style: Theme.of(context).textTheme.subtitle2,
+                    style: Theme.of(context).textTheme.titleSmall,
                   ),
                 ],
               ),
@@ -293,7 +293,7 @@ class LayoutScreen extends StatelessWidget {
               quarterTurns: 3,
               child: Text(
                 'new',
-                style: Theme.of(context).textTheme.subtitle2,
+                style: Theme.of(context).textTheme.titleSmall,
               ),
             ),
           ],

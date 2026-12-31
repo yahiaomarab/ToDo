@@ -25,14 +25,14 @@ class Notifacition_Screen extends StatelessWidget {
             ),
             Text(
               'Hello Yahia,',
-              style: Theme.of(context).textTheme.bodyText1,
+              style: Theme.of(context).textTheme.bodyLarge,
             ),
             SizedBox(
               height: 10,
             ),
             Text(
               'You have a new notification',
-              style: Theme.of(context).textTheme.subtitle1,
+              style: Theme.of(context).textTheme.titleMedium,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
             ),
@@ -82,7 +82,7 @@ class Notifacition_Screen extends StatelessWidget {
                       ),
                       Text(
                         'aga /Dakahlia/egypt',
-                        style: Theme.of(context).textTheme.subtitle2,
+                        style: Theme.of(context).textTheme.titleSmall,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                       ),
@@ -113,7 +113,7 @@ class Notifacition_Screen extends StatelessWidget {
                       ),
                       Text(
                         'jagjsdlk dasgjkla sdg askldjgan s ksdgajsk gag aksjd gj aslkdgja sglk sdgkalsg dslkga gkajga dglasjg algjsa klgd sadlgk asdglkasdj galgashjgs',
-                        style: Theme.of(context).textTheme.subtitle2,
+                        style: Theme.of(context).textTheme.titleSmall,
                       ),
                       SizedBox(
                         height: 25,
@@ -142,7 +142,7 @@ class Notifacition_Screen extends StatelessWidget {
                       ),
                       Text(
                         '10:20',
-                        style: Theme.of(context).textTheme.subtitle2,
+                        style: Theme.of(context).textTheme.titleSmall,
                       ),
                       SizedBox(
                         height: 20,
